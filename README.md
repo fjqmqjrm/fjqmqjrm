@@ -1,4 +1,4 @@
-<p><img src="./assets/header.svg" alt="uni. From messy data to the best decision. 머리띠를 묶고 주먹을 쥔 토끼 개발자" width="100%"></p>
+
 
 ### Hi, I'm uni! I learn new domains fast and let the data do the talking. 👋
 
